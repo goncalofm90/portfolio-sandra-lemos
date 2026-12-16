@@ -255,6 +255,8 @@ const SECTIONS = [
     ],
   },
   {
+    designIndex: 7,
+    total: 8,
     title: "Guest App — Upgrade & Room Key",
     image:
       "/images/paragraph-images/project-4/guest-app-upgrade-room-key-4.png",
@@ -267,6 +269,8 @@ const SECTIONS = [
     ],
   },
   {
+    designIndex: 8,
+    total: 8,
     title: "Hero Section",
     badge: "Landing Page",
     image: "/images/paragraph-images/project-4/hero-section-4.png",
@@ -373,7 +377,7 @@ const NAV_SECTIONS = [
 // ─── Sub-components ──────────────────────────────────────────────────────────
 
 const Badge = ({ label }: { label: string }) => (
-  <div className="w-fit bg-white text-md px-4 py-4.5 mb-42 rounded-full border border-gray-200 font-kalam-400 text-black flex items-center justify-center gap-2">
+  <div className="w-fit bg-white text-sm px-3 py-1.5 mb-0 lg:mb-2 rounded-full border border-gray-200 font-kalam-400 text-black flex items-center justify-center gap-2">
     {label}
   </div>
 );
@@ -387,7 +391,7 @@ const SectionParagraphs = ({
 }) =>
   paragraphs.map((p, i) => (
     <div key={i}>
-      <div className="mb-6 lg:mb-8">
+      <div className="mb-6 lg:mb-2">
         <p>
           {p.bold && <strong>{p.bold} </strong>}
           {p.text}

@@ -357,7 +357,7 @@ const NAV_SECTIONS = [
 // ─── Sub-components ──────────────────────────────────────────────────────────
 
 const Badge = ({ label }: { label: string }) => (
-  <div className="w-fit bg-white text-md px-4 py-4.5 mb-42 rounded-full border border-gray-200 font-kalam-400 text-black flex items-center justify-center gap-2">
+  <div className="w-fit bg-white text-sm px-3 py-1.5 mb-0 lg:mb-2 rounded-full border border-gray-200 font-kalam-400 text-black flex items-center justify-center gap-2">
     {label}
   </div>
 );
@@ -371,7 +371,7 @@ const SectionParagraphs = ({
 }) =>
   paragraphs.map((p, i) => (
     <div key={i}>
-      <div className="mb-6 lg:mb-4">
+      <div className="mb-6 lg:mb-2">
         <p>
           {p.bold && <strong>{p.bold} </strong>}
           {p.text}

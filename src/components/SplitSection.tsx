@@ -14,11 +14,11 @@ export const SplitSection = ({
   return (
     <section
       id={sectionId}
-      className="lg:snap-start lg:snap-always w-full lg:h-screen lg:overflow-hidden border-t border-gray-100 px-4 py-6 sm:px-12 sm:py-8 lg:px-16 lg:snap-section"
+      className="lg:snap-start lg:snap-always w-full lg:min-h-[calc(100vh-5rem)] border-t border-gray-100 px-4 py-6 sm:px-12 sm:py-8 lg:px-16 lg:pt-24 lg:pb-8 lg:snap-section"
     >
-      <div className="flex h-full w-full flex-col gap-2 lg:flex-row lg:gap-2 items-center justify-center">
+      <div className="flex w-full flex-col gap-2 items-center justify-center lg:min-h-[calc(100vh-13rem)] lg:flex-row lg:gap-2">
         {/* Image */}
-        <div className="flex w-full items-center justify-center rounded-2xl lg:w-5/12">
+        <div className="flex w-full items-center justify-center rounded-2xl lg:w-5/12 lg:self-center">
           <img
             src={image}
             alt={title}
@@ -26,13 +26,13 @@ export const SplitSection = ({
           />
         </div>
         {/* Text */}
-        <div className="flex w-full flex-col justify-center text-base font-lufga-400 text-black sm:text-lg lg:w-1/2 lg:text-lg max-w-2xl space-y-4">
+        <div className="flex w-full max-w-2xl flex-col justify-center space-y-4 text-base font-lufga-400 text-black sm:text-lg lg:w-1/2 lg:space-y-1 lg:text-base 2xl:text-lg">
           {designIndex && (
             <p className="text-start text-lufga-salmon font-lufga-400">
               {designIndex}/{total}
             </p>
           )}
-          <h1 className="text-5xl font-lufga-500 sm:text-6xl">{title}</h1>
+          <h1 className="text-5xl font-lufga-500 sm:text-6xl lg:text-4xl 2xl:text-5xl">{title}</h1>
           {children}
         </div>
       </div>

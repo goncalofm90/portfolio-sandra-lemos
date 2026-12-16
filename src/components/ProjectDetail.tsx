@@ -51,8 +51,12 @@ const ProjectDetail = () => {
           }
         });
 
-        if (bestSection) {
-          (bestSection as HTMLElement).scrollIntoView({
+        const snapTarget = bestSection as HTMLElement | null;
+        if (
+          snapTarget &&
+          snapTarget.getBoundingClientRect().height <= container.clientHeight
+        ) {
+          snapTarget.scrollIntoView({
             behavior: "smooth",
             block: "start",
           });

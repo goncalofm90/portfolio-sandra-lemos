@@ -233,7 +233,7 @@ const SECTIONS = [
     ],
   },
   {
-    designIndex: 2,
+    designIndex: 5,
     total: 7,
     title: "Seat Selection & Payment Confirmation",
     image: "/images/paragraph-images/project-1/seat-selection.png",
@@ -245,7 +245,7 @@ const SECTIONS = [
     ],
   },
   {
-    designIndex: 5,
+    designIndex: 6,
     total: 7,
     title: "Explore & Tickets",
     image: "/images/paragraph-images/project-1/explore.png",
@@ -257,7 +257,7 @@ const SECTIONS = [
     ],
   },
   {
-    designIndex: 6,
+    designIndex: 7,
     total: 7,
     title: "Tablet Interface for Crew Operations",
     image: "/images/paragraph-images/project-1/tablet-interface.png",
@@ -350,14 +350,14 @@ const NAV_SECTIONS = [
 // ─── Sub-components ──────────────────────────────────────────────────────────
 
 const Badge = ({ label }: { label: string }) => (
-  <div className="w-fit bg-white text-md px-4 py-1.5 mb-12 rounded-full border border-gray-200 font-kalam-400 text-black flex items-center justify-center gap-2">
+  <div className="w-fit bg-white text-sm px-3 py-1.5 mb-0 lg:mb-2 rounded-full border border-gray-200 font-kalam-400 text-black flex items-center justify-center gap-2">
     {label}
   </div>
 );
 
 const SectionParagraphs = ({ paragraphs }: { paragraphs: Paragraph[] }) =>
   paragraphs.map((p, i) => (
-    <p key={i} className="mb-6 lg:mb-8">
+    <p key={i} className="mb-6 lg:mb-2">
       {p.bold && <strong>{p.bold} </strong>}
       {p.text}
     </p>

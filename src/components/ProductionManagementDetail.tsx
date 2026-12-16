@@ -270,7 +270,7 @@ const NAV_SECTIONS = [
 
 const SectionParagraphs = ({ paragraphs }: { paragraphs: Paragraph[] }) =>
   paragraphs.map((p, i) => (
-    <p key={i} className="mb-6 lg:mb-8">
+    <p key={i} className="mb-6 lg:mb-2">
       {p.bold && <strong>{p.bold} </strong>}
       {p.text}
     </p>

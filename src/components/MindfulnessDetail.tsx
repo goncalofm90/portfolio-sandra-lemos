@@ -186,7 +186,7 @@ const SECTIONS = [
     ],
   },
   {
-    designIndex: 2,
+    designIndex: 5,
     total: 5,
     title: "Focus Mode",
     image: "/images/paragraph-images/project-3/focus-mode-3.png",
@@ -261,7 +261,7 @@ const NAV_SECTIONS = [
 
 const SectionParagraphs = ({ paragraphs }: { paragraphs: Paragraph[] }) =>
   paragraphs.map((p, i) => (
-    <div key={i} className="mb-6 lg:mb-8">
+    <div key={i} className="mb-6 lg:mb-2">
       <p>
         {p.bold && <strong>{p.bold} </strong>}
         {p.text}
